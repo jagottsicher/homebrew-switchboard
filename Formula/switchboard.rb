@@ -5,15 +5,15 @@
 class Switchboard < Formula
   desc "Control room for coding agents running in GNU screen sessions"
   homepage "https://github.com/jagottsicher/switchboard"
-  version "0.13.1"
+  version "0.14.0"
   license "AGPL-3.0-only"
 
   depends_on "screen"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/jagottsicher/switchboard/releases/download/v0.13.1/switchboard_0.13.1_darwin_amd64.tar.gz"
-      sha256 "07812627ce47ff557c2088c5b0f9f6176c7374331a4549f249c4a759bc513e5a"
+      url "https://github.com/jagottsicher/switchboard/releases/download/v0.14.0/switchboard_0.14.0_darwin_amd64.tar.gz"
+      sha256 "52890ee371dbcbad0ca78c7043a9a2bd0676c0ab80e9a753b75ac35f40728611"
 
       define_method(:install) do
         bin.install "switchboard"
@@ -21,8 +21,8 @@ class Switchboard < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/jagottsicher/switchboard/releases/download/v0.13.1/switchboard_0.13.1_darwin_arm64.tar.gz"
-      sha256 "aa4c541e3e9d112ac194e39e92c0c9a5000e39329868b23362bccdf3721c3474"
+      url "https://github.com/jagottsicher/switchboard/releases/download/v0.14.0/switchboard_0.14.0_darwin_arm64.tar.gz"
+      sha256 "edc72780272aa9cab782bea87a96404fd4cd801c75e39a8bce7a1b9f94175f01"
 
       define_method(:install) do
         bin.install "switchboard"
@@ -33,24 +33,24 @@ class Switchboard < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/jagottsicher/switchboard/releases/download/v0.13.1/switchboard_0.13.1_linux_amd64.tar.gz"
-      sha256 "c9e38b4995d43eb40c62ec99496548ba4e2be23db469ad318135958e0cfebe0c"
+      url "https://github.com/jagottsicher/switchboard/releases/download/v0.14.0/switchboard_0.14.0_linux_amd64.tar.gz"
+      sha256 "9a4064dc5ee7f7e5fbb31718cb4c3714b0b69f1b60e90a09f468226e06e18dd1"
       define_method(:install) do
         bin.install "switchboard"
         bin.install_symlink bin/"switchboard" => "swb"
       end
     end
     if Hardware::CPU.arm? && !Hardware::CPU.is_64_bit?
-      url "https://github.com/jagottsicher/switchboard/releases/download/v0.13.1/switchboard_0.13.1_linux_armv6.tar.gz"
-      sha256 "df05943d02aa78fa236fe6eaf80c39367eed75fec5d66c0a11f709c62ddfcb6c"
+      url "https://github.com/jagottsicher/switchboard/releases/download/v0.14.0/switchboard_0.14.0_linux_armv6.tar.gz"
+      sha256 "3564a13b282162f74cc0b6b21ad60103a9db11ac073a221db772589b4684dce6"
       define_method(:install) do
         bin.install "switchboard"
         bin.install_symlink bin/"switchboard" => "swb"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/jagottsicher/switchboard/releases/download/v0.13.1/switchboard_0.13.1_linux_arm64.tar.gz"
-      sha256 "60cf25d95e3ade7b45086517be32c5aaa7be4909ff03b9ad840ac6bfd0cf8ee2"
+      url "https://github.com/jagottsicher/switchboard/releases/download/v0.14.0/switchboard_0.14.0_linux_arm64.tar.gz"
+      sha256 "608ef5d5eb671ce4804f1cb9fb7e45337583b3f6275ed2d112822c224ba0f5ef"
       define_method(:install) do
         bin.install "switchboard"
         bin.install_symlink bin/"switchboard" => "swb"
